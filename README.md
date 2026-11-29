@@ -4,6 +4,7 @@
 
 - **ชื่อ:** Wutthiphat Srisaart
 - **ชื่อเล่น:** FiveGi
+- **GitHub:** [FiveGi](https://github.com/FiveGi)
 - **มหาวิทยาลัย:** มหาวิทยาลัยเกษตรศาสตร์ วิทยาเขตศรีราชา
 - **งานอดิเรก:** 
   - เล่นเกม
